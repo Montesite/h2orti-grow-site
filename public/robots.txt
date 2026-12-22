@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.h2ortihidroponia.com.br/sitemap.xml
+Sitemap: https://h2ortihidroponia.com.br/sitemap.xml
